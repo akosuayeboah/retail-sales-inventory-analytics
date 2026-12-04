@@ -1,0 +1,47 @@
+RETAIL SALES & INVENTORY ANALYTICS PROJECT
+
+Goal:
+Build an end-to-end SQL Server analytics project from raw CSV files to a dashboard.
+
+Suggested flow:
+1. Import the raw CSV files into SQL Server staging tables.
+2. Profile the data: row counts, NULLs, duplicates, invalid values, bad dates, bad foreign keys.
+3. Clean the data with SQL.
+4. Load clean tables.
+5. Build analytical views.
+6. Answer business questions with SQL.
+7. Connect Power BI (or another BI tool) to the clean/views layer.
+8. Document the project in GitHub.
+
+Important:
+The raw files intentionally contain data-quality problems. Do NOT silently edit the CSVs first. Practice finding and fixing the problems in SQL.
+
+Main business questions:
+- What is monthly revenue?
+- What is the average order value?
+- Which products generate the most revenue?
+- Which categories generate the most revenue?
+- Which stores perform best?
+- What percentage of orders are cancelled?
+- Which products are low/out of stock?
+- Which products have high sales but low inventory?
+- Which customers generate the most revenue?
+- Which products have never appeared in a completed sale?
+
+Suggested dashboard KPIs:
+Total Revenue, Total Orders, Average Order Value, Cancellation Rate, Units Sold.
+Suggested visuals:
+Monthly Revenue Trend, Revenue by Category, Top 10 Products, Revenue by Store,
+Order Status, Low Stock Products, Revenue by State, and a detail table.
+
+GitHub structure:
+README.md
+data/raw/
+sql/01_create_database.sql
+sql/02_create_staging_tables.sql
+sql/03_data_quality_checks.sql
+sql/04_clean_and_load.sql
+sql/05_analysis_queries.sql
+sql/06_dashboard_views.sql
+dashboard/
+screenshots/
