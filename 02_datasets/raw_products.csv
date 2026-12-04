@@ -1,0 +1,81 @@
+product_id,sku,product_name,category,unit_price,reorder_level,supplier_id
+10001,SKU-10001,Nova Headphones 1,Electronics,129.56,19,1003
+10002,SKU-10002,Core Wireless Mouse 2,Electronics,269.0,7,1001
+10003,SKU-10003,Vertex Bluetooth Speaker 3,Electronics,231.37,6,1009
+10004,SKU-10004,Core Water Bottle 4,Home & Kitchen,105.43,22,1001
+10005,SKU-10005,Urban Blender 5,Home & Kitchen,130.82,18,1006
+10006,SKU-10006,Nova Keyboard 6,Electronics,50.75,27,1010
+10007,SKU-10007,Nova Calculator 7,Office,211.07,12,1007
+10008,SKU-10008,Core USB-C Hub 8,Electronics,374.6,28,1010
+10009,SKU-10009,Nova Coffee Maker 9,Home & Kitchen,300.28,23,1002
+10010,SKU-10010,Nova Water Bottle 10,Home & Kitchen,130.86,28,1003
+10011,SKU-10011,Peak Printer Paper 11,Office,304.22,9,1010
+10012,SKU-10012,Core Desk Lamp 12,Home & Kitchen,116.21,34,1007
+10013,SKU-10013,Core Printer Paper 13,Office,310.6,8,1004
+10014,SKU-10014,Peak Keyboard 14,Electronics,126.34,18,1010
+10015,SKU-10015,Vertex Calculator 15,Office,228.66,34,1003
+10016,SKU-10016,Vertex Printer Paper 16,Office,337.29,39,1005
+10017,SKU-10017,Urban Travel Adapter 17,Accessories,184.54,19,1003
+10018,SKU-10018,Urban Phone Case 18,Accessories,342.06,12,1003
+10019,SKU-10019,Urban Storage Bin 19,Home & Kitchen,36.08,29,1010
+10020,SKU-10020,Core Dumbbell Set 20,Fitness,437.22,5,1002
+10021,SKU-10021,Peak Wallet 21,Accessories,158.36,23,1007
+10022,SKU-10022,Urban Coffee Maker 22,Home & Kitchen,429.59,21,1009
+10023,SKU-10023,Core Coffee Maker 23,Home & Kitchen,392.77,24,1009
+10024,SKU-10024,Vertex Laptop Sleeve 24,Accessories,173.27,15,1009
+10025,SKU-10025,Nova Travel Adapter 25,Accessories,151.28,6,1002
+10026,SKU-10026,Peak Printer Paper 26,Office,33.6,10,1002
+10027,SKU-10027,Nova Foam Roller 27,Fitness,346.5,13,1008
+10028,SKU-10028,Vertex Backpack 28,Accessories,241.23,32,1004
+10029,SKU-10029,Vertex Wallet 29,Accessories,145.78,28,1008
+10030,SKU-10030,Urban Phone Case 30,Accessories,117.57,9,1006
+10031,SKU-10031,Core Webcam 31,Electronics,109.71,19,1001
+10032,SKU-10032,Nova Bluetooth Speaker 32,Electronics,37.79,7,1006
+10033,SKU-10033,Core Bluetooth Speaker 33,Electronics,131.09,36,1004
+10034,SKU-10034,Vertex Wallet 34,Accessories,421.5,35,1004
+10035,SKU-10035,Urban Resistance Bands 35,Fitness,49.69,32,1006
+10036,SKU-10036,Urban Jump Rope 36,Fitness,389.82,8,1002
+10037,SKU-10037,Urban Headphones 37,Electronics,157.97,11,1004
+10038,SKU-10038,Vertex Storage Bin 38,Home & Kitchen,206.29,32,1003
+10039,SKU-10039,Urban Printer Paper 39,Office,394.52,9,1008
+10040,SKU-10040,Nova Phone Case 40,Accessories,296.25,39,1001
+10041,SKU-10041,Vertex Bluetooth Speaker 41,Electronics,187.64,35,1004
+10042,SKU-10042,Nova Resistance Bands 42,Fitness,175.51,29,1005
+10043,SKU-10043,Peak Jump Rope 43,Fitness,315.89,40,1008
+10044,SKU-10044,Vertex Blender 44,Home & Kitchen,104.22,8,1010
+10045,SKU-10045,Nova Wallet 45,Accessories,146.61,8,1010
+10046,SKU-10046,Core Foam Roller 46,Fitness,77.59,37,1002
+10047,SKU-10047,Nova Storage Bin 47,Home & Kitchen,38.04,20,1007
+10048,SKU-10048,Core Bluetooth Speaker 48,Electronics,263.88,7,1010
+10049,SKU-10049,Urban Headphones 49,Electronics,265.98,38,1006
+10050,SKU-10050,Vertex Calculator 50,Office,324.56,20,1005
+10051,SKU-10051,Vertex Gym Bag 51,Fitness,293.31,34,1006
+10052,SKU-10052,Nova Keyboard 52,Electronics,282.55,11,1002
+10053,SKU-10053,Vertex Travel Adapter 53,Accessories,125.22,27,1002
+10054,SKU-10054,Peak Blender 54,Home & Kitchen,77.72,39,1005
+10055,SKU-10055,Core Phone Case 55,Accessories,303.2,40,1005
+10056,SKU-10056,Vertex USB-C Hub 56,Electronics,59.02,11,1009
+10057,SKU-10057,Peak Blender 57,Home & Kitchen,275.33,26,1004
+10058,SKU-10058,Core Desk Organizer 58,Office,119.0,8,1002
+10059,SKU-10059,Peak Yoga Mat 59,Fitness,9.57,13,1005
+10060,SKU-10060,Urban Storage Bin 60,Home & Kitchen,319.91,40,1001
+10061,SKU-10061,Nova Headphones 61,Electronics,407.54,39,1001
+10062,SKU-10062,Core Monitor Stand 62,Office,73.46,13,1001
+10063,SKU-10063,Peak Notebook 63,Office,405.32,18,1004
+10064,SKU-10064,Peak Webcam 64,Electronics,398.79,31,1010
+10065,SKU-10065,Vertex Air Fryer 65,Home & Kitchen,439.48,16,1007
+10066,SKU-10066,Vertex Headphones 66,Electronics,416.62,31,1004
+10067,SKU-10067,Vertex Calculator 67,Office,55.78,7,1008
+10068,SKU-10068,Vertex Water Bottle 68,Home & Kitchen,162.55,19,1004
+10069,SKU-10069,Vertex Keyboard 69,Electronics,153.09,9,1005
+10070,SKU-10070,Core Desk Organizer 70,Office,308.35,39,1006
+10071,SKU-10071,Nova USB-C Hub 71,Electronics,86.93,21,1001
+10072,SKU-10072,Core Keyboard 72,Electronics,160.79,25,1007
+10073,SKU-10073,Core Phone Case 73,Accessories,178.26,17,1005
+10074,SKU-10074,Urban Wireless Mouse 74,Electronics,237.8,39,1004
+10075,SKU-10075,Urban Notebook 75,Office,427.4,26,1010
+10076,SKU-10076,Nova Calculator 76,Office,405.82,37,1005
+10077,SKU-10077,Peak Jump Rope 77,Fitness,316.17,40,1003
+10078,SKU-10078,Urban Desk Lamp 78,Home & Kitchen,423.64,16,1010
+10079,SKU-10079,Peak Charging Cable 79,Accessories,250.19,5,1005
+10080,SKU-10080,Vertex Desk Organizer 80,Office,355.31,25,1008
